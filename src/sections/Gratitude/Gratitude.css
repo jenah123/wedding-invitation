@@ -1,0 +1,149 @@
+.gratitude-section{
+
+    position:relative;
+
+    padding:100px 20px;
+
+    background:
+    linear-gradient(180deg,#FDFBF8 0%,#F8F3EB 100%);
+
+    overflow:hidden;
+}
+
+/* Decorative Glow */
+
+.gratitude-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    background:rgba(200,169,106,.08);
+
+    filter:blur(90px);
+
+    left:-120px;
+    top:-120px;
+}
+
+.gratitude-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:260px;
+    height:260px;
+
+    border-radius:50%;
+
+    background:rgba(200,169,106,.06);
+
+    right:-100px;
+    bottom:-100px;
+}
+
+.gratitude-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:700px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+.gratitude-subtitle{
+
+    font-family:Poppins,sans-serif;
+
+    letter-spacing:6px;
+
+    font-size:.75rem;
+
+    color:#C8A96A;
+
+    margin-bottom:18px;
+}
+
+.gratitude-title{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:3rem;
+
+    font-weight:500;
+
+    color:#333;
+
+    margin-bottom:30px;
+}
+
+.gratitude-text{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:1.35rem;
+
+    line-height:2;
+
+    color:#666;
+}
+
+.gold-divider{
+
+    width:80px;
+
+    height:2px;
+
+    background:#C8A96A;
+
+    margin:45px auto;
+}
+
+.gratitude-footer{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:1.25rem;
+
+    color:#555;
+
+    font-style:italic;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.gratitude-section{
+
+    padding:70px 22px;
+}
+
+.gratitude-title{
+
+    font-size:2.3rem;
+}
+
+.gratitude-text{
+
+    font-size:1.08rem;
+
+    line-height:1.9;
+}
+
+.gratitude-footer{
+
+    font-size:1.05rem;
+}
+
+}

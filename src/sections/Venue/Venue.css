@@ -1,0 +1,130 @@
+.venue-section {
+    position: relative;
+    padding: 90px 20px;
+    background: linear-gradient(180deg, #fcfaf7 0%, #f8f2ea 100%);
+    overflow: hidden;
+}
+
+/* Decorative circles */
+
+.venue-section::before,
+.venue-section::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(200, 169, 106, 0.06);
+    filter: blur(80px);
+}
+
+.venue-section::before {
+    top: -100px;
+    left: -100px;
+}
+
+.venue-section::after {
+    bottom: -100px;
+    right: -100px;
+}
+
+.venue-container {
+    position: relative;
+    z-index: 2;
+    max-width: 420px;
+    margin: auto;
+    text-align: center;
+}
+
+.venue-subtitle {
+    font-family: Poppins, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 6px;
+    color: #c8a96a;
+    margin-bottom: 14px;
+}
+
+.venue-title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.3rem;
+    color: #333;
+    margin-bottom: 35px;
+}
+
+.venue-image-wrapper {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,.12);
+}
+
+.venue-image {
+    width: 100%;
+    display: block;
+    animation: zoomImage 10s ease-in-out infinite alternate;
+}
+
+.venue-location {
+    margin-top: 25px;
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.venue-time {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 18px 0 35px;
+    color: #b88b39;
+    font-weight: 500;
+}
+
+.venue-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 40px;
+    background: #c8a96a;
+    color: white;
+    text-decoration: none;
+    font-family: Poppins, sans-serif;
+    transition: .3s;
+    box-shadow: 0 12px 30px rgba(200,169,106,.3);
+}
+
+.venue-btn:hover {
+    background: #b88b39;
+    transform: translateY(-3px);
+}
+
+@keyframes zoomImage {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.06);
+    }
+}
+
+/* Mobile */
+
+@media (max-width:768px) {
+
+    .venue-section {
+        padding: 70px 18px;
+    }
+
+    .venue-title {
+        font-size: 2rem;
+    }
+
+    .venue-location {
+        font-size: .95rem;
+    }
+
+    .venue-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

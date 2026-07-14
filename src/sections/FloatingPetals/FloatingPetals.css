@@ -1,0 +1,57 @@
+.petals{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:1;
+}
+
+.petal{
+    position:absolute;
+    top:-10%;
+
+    will-change:transform;
+
+    animation-name:floatPetal;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+}
+
+@keyframes floatPetal{
+
+    0%{
+        transform:
+            translateY(-10vh)
+            translateX(0)
+            rotate(0deg);
+    }
+
+    25%{
+        transform:
+            translateY(30vh)
+            translateX(-30px)
+            rotate(90deg);
+    }
+
+    50%{
+        transform:
+            translateY(60vh)
+            translateX(20px)
+            rotate(180deg);
+    }
+
+    75%{
+        transform:
+            translateY(90vh)
+            translateX(-25px)
+            rotate(270deg);
+    }
+
+    100%{
+        transform:
+            translateY(120vh)
+            translateX(25px)
+            rotate(360deg);
+    }
+
+}

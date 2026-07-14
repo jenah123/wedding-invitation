@@ -1,0 +1,285 @@
+.invitation-section{
+    position:relative;
+    overflow:hidden;
+
+    padding:90px 24px;
+
+    background:
+        linear-gradient(180deg,#fffdf9,#f8f3eb);
+}
+
+/* Paper texture */
+
+.invitation-section::before{
+
+    content:"";
+
+    position:absolute;
+    inset:0;
+
+    background:url("../../assets/paper-texture.jpg");
+
+    opacity:.05;
+
+    pointer-events:none;
+}
+
+/* Flowers */
+
+.flower{
+
+    position:absolute;
+
+    width:220px;
+
+    opacity:.18;
+
+    pointer-events:none;
+
+    animation:float 7s ease-in-out infinite;
+}
+
+.flower-left{
+
+    left:-70px;
+
+    top:60px;
+
+    transform:rotate(-18deg);
+}
+
+.flower-right{
+
+    right:-70px;
+
+    bottom:40px;
+
+    transform:rotate(20deg);
+
+    animation-delay:3s;
+}
+
+/* Content */
+
+.invitation-wrapper{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:650px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+.arabic{
+
+    color:#b88b39;
+
+    font-size:2rem;
+
+    margin-bottom:24px;
+}
+
+.intro{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:1.25rem;
+
+    color:#666;
+
+    line-height:2;
+}
+
+.couple{
+
+    margin-top:35px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:3rem;
+
+    font-weight:500;
+
+    color:#333;
+}
+
+.amp{
+
+    margin:15px 0;
+
+    color:#c8a96a;
+
+    font-size:2rem;
+}
+
+.gold-line{
+
+    width:90px;
+
+    height:1px;
+
+    margin:35px auto;
+
+    background:#c8a96a;
+}
+
+.date{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:2rem;
+
+    color:#333;
+}
+
+.time{
+
+    margin-top:12px;
+
+    color:#888;
+
+    letter-spacing:1px;
+}
+
+.venue-title{
+
+    margin-top:10px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:1.6rem;
+
+    color:#333;
+}
+
+.venue{
+
+    margin-top:15px;
+
+    font-size:1.15rem;
+
+    font-weight:600;
+
+    color:#444;
+}
+
+.location{
+
+    margin-top:8px;
+
+    color:#777;
+
+    line-height:1.7;
+}
+
+.location-btn{
+
+    display:inline-block;
+
+    margin-top:35px;
+
+    padding:14px 34px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#c8a96a;
+
+    transition:.35s;
+}
+
+.location-btn:hover{
+
+    background:#b68c42;
+
+    transform:translateY(-4px);
+}
+
+/* Floating */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px) rotate(0deg);
+
+}
+
+50%{
+
+transform:translateY(-18px) rotate(4deg);
+
+}
+
+100%{
+
+transform:translateY(0px) rotate(0deg);
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.invitation-section{
+
+    padding:70px 20px;
+}
+
+.flower{
+
+    width:150px;
+
+    opacity:.12;
+}
+
+.flower-left{
+
+    left:-60px;
+}
+
+.flower-right{
+
+    right:-60px;
+}
+
+.arabic{
+
+    font-size:1.4rem;
+}
+
+.intro{
+
+    font-size:1rem;
+}
+
+.couple{
+
+    font-size:2.2rem;
+}
+
+.date{
+
+    font-size:1.6rem;
+}
+
+.venue-title{
+
+    font-size:1.3rem;
+}
+
+.location-btn{
+
+    width:100%;
+}
+
+}

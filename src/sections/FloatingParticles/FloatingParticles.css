@@ -1,0 +1,44 @@
+.particles{
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:0;
+}
+
+.particle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    background:#d4af37;
+
+    filter:blur(1px);
+
+    animation:particleFloat ease-in-out infinite;
+}
+
+@keyframes particleFloat{
+
+    0%{
+        transform:translateY(0) translateX(0);
+    }
+
+    25%{
+        transform:translateY(-15px) translateX(10px);
+    }
+
+    50%{
+        transform:translateY(-30px) translateX(-10px);
+    }
+
+    75%{
+        transform:translateY(-15px) translateX(8px);
+    }
+
+    100%{
+        transform:translateY(0) translateX(0);
+    }
+
+}

@@ -1,0 +1,21 @@
+body{
+
+    background:var(--sage);
+
+    color:var(--green);
+
+    font-family:"Cormorant Garamond",serif;
+
+}
+
+button{
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}

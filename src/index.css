@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap");
+@import "./styles/variables.css";
+@import "./styles/globals.css";
+:root{
+  --bg:#EEF2EB;
+  --card:#FFFFFC;
+  --text:#3F4A3C;
+  --gold:#B08D57;
+  --border:#D8DCCF;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+
+  background:
+    radial-gradient(circle at top left,
+      rgba(255,255,255,.35),
+      transparent 40%),
+
+    radial-gradient(circle at bottom right,
+      rgba(176,141,87,.12),
+      transparent 35%),
+
+    #BECBB5;
+
+  color: #3D473A;
+
+  font-family: "Cormorant Garamond", serif;
+
+  overflow-x: hidden;
+}
+*{
+  box-sizing:border-box;
+}
